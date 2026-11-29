@@ -59,7 +59,7 @@ export function Listening({ profileUrl }: { profileUrl?: string }) {
       <div className="mt-2">
         <h3 className="font-semibold">Upcoming</h3>
         <ul className="mt-2 divide-y border-y font-mono text-xs">
-          {["EDCLV 2027", "Ultra Miami 2027"].map((event) => (
+          {["ALLEYCVT Boston 2026", "EDCLV 2027", "Ultra Miami 2027"].map((event) => (
             <li key={event} className="py-2">
               {event}
             </li>
