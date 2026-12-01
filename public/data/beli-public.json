@@ -4,7 +4,7 @@
     "handle": "charlestang06",
     "url": "https://beliapp.co/app/charlestang06"
   },
-  "syncedAt": "2026-11-29T21:18:18.876930+00:00",
+  "syncedAt": "2026-12-01T03:52:18.750316+00:00",
   "source": "live",
   "calendarSemantics": "Dining activity recorded on Beli. Retrieved calendar months show the source report through the sync date; gaps mean no recorded activity, not no dining. Other months contain only explicit visit_dates and gaps are unknown. Counts may include repeat records for the same place.",
   "calendarMonths": [
@@ -18,7 +18,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "stats": {
     "rankedPlaces": 612,
@@ -1153,8 +1154,8 @@
       ],
       "websiteUrl": "http://www.alforno.com/",
       "coordinates": {
-        "lat": 41.81731,
-        "lng": -71.4006467
+        "lat": 41.81729060000001,
+        "lng": -71.4006639
       },
       "imageUrl": "/images/food/al-forno-restaurant-9b96be20ca-own-fff8e8b620.webp",
       "name": "Al Forno Restaurant",
@@ -1162,7 +1163,8 @@
       "country": "United States",
       "cuisines": [
         "Italian",
-        "Pizza"
+        "Pizza",
+        "New England"
       ],
       "score": 9.508278145695364,
       "rank": null,
@@ -10266,7 +10268,9 @@
       "name": "THE TREE (Shanghai Jing'an Joy City North Block Shop)",
       "city": "Shanghai",
       "country": "China",
-      "cuisines": [],
+      "cuisines": [
+        "Chinese"
+      ],
       "score": 2.9875,
       "rank": null,
       "dates": [
