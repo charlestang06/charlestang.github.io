@@ -4,7 +4,7 @@
     "handle": "charlestang06",
     "url": "https://beliapp.co/app/charlestang06"
   },
-  "syncedAt": "2026-12-01T03:52:18.750316+00:00",
+  "syncedAt": "2026-12-02T11:49:04.585171+00:00",
   "source": "live",
   "calendarSemantics": "Dining activity recorded on Beli. Retrieved calendar months show the source report through the sync date; gaps mean no recorded activity, not no dining. Other months contain only explicit visit_dates and gaps are unknown. Counts may include repeat records for the same place.",
   "calendarMonths": [
@@ -1076,7 +1076,7 @@
       "firstRankedAt": "2026-05-10T00:13:31.390409Z"
     },
     {
-      "key": "el-cochi-food-truck-6d6faea3d9",
+      "key": "tacos-el-cochi-a569060f1b",
       "categories": [
         "Restaurant"
       ],
@@ -1085,8 +1085,8 @@
         "lat": 38.8565025,
         "lng": -77.1087881
       },
-      "imageUrl": "/images/food/el-cochi-food-truck-6d6faea3d9-own-3f4eefc1e0.webp",
-      "name": "El Cochi Food Truck",
+      "imageUrl": "/images/food/tacos-el-cochi-a569060f1b-own-3f4eefc1e0.webp",
+      "name": "TACOS El Cochi",
       "city": "Arlington, VA",
       "country": "United States",
       "cuisines": [
@@ -5247,7 +5247,8 @@
       "country": "United States",
       "cuisines": [
         "Mediterranean",
-        "Midwestern"
+        "American",
+        "Middle Eastern"
       ],
       "score": 7.7380794701986755,
       "rank": null,
@@ -5756,8 +5757,6 @@
       "city": "San Francisco, CA",
       "country": "United States",
       "cuisines": [
-        "Spanish",
-        "Tapas",
         "Spanish",
         "Tapas"
       ],
@@ -12184,7 +12183,7 @@
       ],
       "websiteUrl": "http://gcbpvd.org/",
       "coordinates": {
-        "lat": 41.82330769999999,
+        "lat": 41.8233077,
         "lng": -71.401068
       },
       "imageUrl": "/images/food/grad-center-bar-c55fd4f0c8-own-c0ef91bf36.webp",
@@ -17292,7 +17291,7 @@
       "date": "2026-11-29",
       "count": 1,
       "restaurants": [
-        "el-cochi-food-truck-6d6faea3d9"
+        "tacos-el-cochi-a569060f1b"
       ]
     }
   ]
