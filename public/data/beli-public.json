@@ -4,7 +4,7 @@
     "handle": "charlestang06",
     "url": "https://beliapp.co/app/charlestang06"
   },
-  "syncedAt": "2026-12-02T11:49:04.585171+00:00",
+  "syncedAt": "2026-12-02T20:41:46.519524+00:00",
   "source": "live",
   "calendarSemantics": "Dining activity recorded on Beli. Retrieved calendar months show the source report through the sync date; gaps mean no recorded activity, not no dining. Other months contain only explicit visit_dates and gaps are unknown. Counts may include repeat records for the same place.",
   "calendarMonths": [
@@ -22,7 +22,7 @@
     "2026-12"
   ],
   "stats": {
-    "rankedPlaces": 612,
+    "rankedPlaces": 613,
     "rankedThisYear": null,
     "weekStreak": null
   },
@@ -13332,32 +13332,6 @@
       "firstRankedAt": "2026-07-26T06:33:21.904388Z"
     },
     {
-      "key": "jagalchi-f45a899efa",
-      "categories": [
-        "Bakery"
-      ],
-      "websiteUrl": "https://www.instagram.com/jagalchi_official/",
-      "coordinates": {
-        "lat": 37.6719254,
-        "lng": -122.4693743
-      },
-      "imageUrl": "/images/food/jagalchi-f45a899efa-own-3c1bef694f.webp",
-      "name": "Jagalchi",
-      "city": "Daly City, CA",
-      "country": "United States",
-      "cuisines": [
-        "Korean",
-        "Market",
-        "Bakery"
-      ],
-      "score": 10.0,
-      "rank": null,
-      "dates": [
-        "2026-02-22"
-      ],
-      "firstRankedAt": "2026-02-23T02:13:59.599581Z"
-    },
-    {
       "key": "diamond-tart-39ab4fff04",
       "categories": [
         "Bakery"
@@ -13381,6 +13355,31 @@
         "2026-01-09"
       ],
       "firstRankedAt": "2026-01-09T19:47:32.883086Z"
+    },
+    {
+      "key": "popup-bagels-c306f5fecb",
+      "categories": [
+        "Bakery"
+      ],
+      "websiteUrl": "https://www.popupbagels.com/",
+      "coordinates": {
+        "lat": 38.9048364,
+        "lng": -77.0630218
+      },
+      "imageUrl": "/images/food/popup-bagels-c306f5fecb-own-f484a7c5ab.webp",
+      "name": "PopUp Bagels",
+      "city": "Washington, DC",
+      "country": "United States",
+      "cuisines": [
+        "Bagels",
+        "Breakfast"
+      ],
+      "score": 9.842857142857143,
+      "rank": null,
+      "dates": [
+        "2026-10-17"
+      ],
+      "firstRankedAt": "2026-12-02T13:49:57.296939Z"
     },
     {
       "key": "magnolia-bakery-bbfa7ac5ba",
@@ -13460,31 +13459,6 @@
       "firstRankedAt": "2026-06-04T20:32:03.652892Z"
     },
     {
-      "key": "popup-bagels-c306f5fecb",
-      "categories": [
-        "Bakery"
-      ],
-      "websiteUrl": "https://www.popupbagels.com/",
-      "coordinates": {
-        "lat": 38.9048364,
-        "lng": -77.0630218
-      },
-      "imageUrl": "/images/food/popup-bagels-c306f5fecb-own-f484a7c5ab.webp",
-      "name": "PopUp Bagels",
-      "city": "Washington, DC",
-      "country": "United States",
-      "cuisines": [
-        "Bagels",
-        "Breakfast"
-      ],
-      "score": 9.214285714285715,
-      "rank": null,
-      "dates": [
-        "2026-10-17"
-      ],
-      "firstRankedAt": "2026-10-17T23:28:28.926413Z"
-    },
-    {
       "key": "great-taste-bakery-restaurant-af0f9903c3",
       "categories": [
         "Bakery"
@@ -13503,7 +13477,7 @@
         "Cantonese",
         "Dim Sum"
       ],
-      "score": 9.057142857142857,
+      "score": 9.214285714285715,
       "rank": null,
       "dates": [
         "2026-11-21"
@@ -13527,7 +13501,7 @@
       "cuisines": [
         "Bakery"
       ],
-      "score": 8.9,
+      "score": 9.057142857142857,
       "rank": null,
       "dates": [
         "2026-05-03"
@@ -13553,7 +13527,7 @@
         "Bakery",
         "Breakfast"
       ],
-      "score": 8.742857142857144,
+      "score": 8.9,
       "rank": null,
       "dates": [
         "2026-06-07"
@@ -13579,12 +13553,38 @@
         "Cafe",
         "Dessert"
       ],
-      "score": 8.585714285714285,
+      "score": 8.742857142857144,
       "rank": null,
       "dates": [
         "2026-09-07"
       ],
       "firstRankedAt": "2026-09-07T15:58:06.067302Z"
+    },
+    {
+      "key": "jagalchi-f45a899efa",
+      "categories": [
+        "Bakery"
+      ],
+      "websiteUrl": "https://www.instagram.com/jagalchi_official/",
+      "coordinates": {
+        "lat": 37.6719254,
+        "lng": -122.4693743
+      },
+      "imageUrl": "/images/food/jagalchi-f45a899efa-own-3c1bef694f.webp",
+      "name": "Jagalchi",
+      "city": "Daly City, CA",
+      "country": "United States",
+      "cuisines": [
+        "Korean",
+        "Market",
+        "Bakery"
+      ],
+      "score": 8.585714285714285,
+      "rank": null,
+      "dates": [
+        "2026-02-22"
+      ],
+      "firstRankedAt": "2026-12-02T13:49:57.296838Z"
     },
     {
       "key": "t-market-782de02741",
@@ -13871,10 +13871,34 @@
       "cuisines": [
         "Brunch"
       ],
-      "score": 6.228571428571429,
+      "score": 6.2875000000000005,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-08-13T23:45:46.107035Z"
+    },
+    {
+      "key": "la-mexicana-bakery-aada3afcc6",
+      "categories": [
+        "Bakery"
+      ],
+      "websiteUrl": null,
+      "coordinates": {
+        "lat": 37.7529574,
+        "lng": -122.408424
+      },
+      "imageUrl": "/images/food/la-mexicana-bakery-aada3afcc6-own-7ddb296744.webp",
+      "name": "La Mexicana Bakery",
+      "city": "San Francisco, CA",
+      "country": "United States",
+      "cuisines": [
+        "Mexican"
+      ],
+      "score": 5.875,
+      "rank": null,
+      "dates": [
+        "2025-06-02"
+      ],
+      "firstRankedAt": "2026-12-02T13:52:11.531901Z"
     },
     {
       "key": "mei-lai-wah-9be418337c",
@@ -13895,7 +13919,7 @@
         "Bakery",
         "Dim Sum"
       ],
-      "score": 5.757142857142857,
+      "score": 5.4625,
       "rank": null,
       "dates": [
         "2026-06-28"
@@ -13919,7 +13943,7 @@
       "cuisines": [
         "Donuts"
       ],
-      "score": 5.2857142857142865,
+      "score": 5.050000000000001,
       "rank": null,
       "dates": [
         "2026-10-16"
@@ -13943,7 +13967,7 @@
       "cuisines": [
         "Cookies"
       ],
-      "score": 4.814285714285715,
+      "score": 4.6375,
       "rank": null,
       "dates": [
         "2026-01-28"
@@ -13967,7 +13991,7 @@
       "cuisines": [
         "Bakery"
       ],
-      "score": 4.342857142857143,
+      "score": 4.2250000000000005,
       "rank": null,
       "dates": [
         "2026-02-18"
@@ -13991,7 +14015,7 @@
       "cuisines": [
         "Halal"
       ],
-      "score": 3.871428571428572,
+      "score": 3.8125000000000004,
       "rank": null,
       "dates": [
         "2026-06-14"
@@ -15250,6 +15274,13 @@
       "count": 1,
       "restaurants": [
         "marugame-udon-20b68c5ec9"
+      ]
+    },
+    {
+      "date": "2025-06-02",
+      "count": 1,
+      "restaurants": [
+        "la-mexicana-bakery-aada3afcc6"
       ]
     },
     {
