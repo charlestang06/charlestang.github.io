@@ -4,7 +4,7 @@
     "handle": "charlestang06",
     "url": "https://beliapp.co/app/charlestang06"
   },
-  "syncedAt": "2026-12-03T15:53:40.751817+00:00",
+  "syncedAt": "2026-12-03T21:13:02.695563+00:00",
   "source": "live",
   "calendarSemantics": "Dining activity recorded on Beli. Retrieved calendar months show the source report through the sync date; gaps mean no recorded activity, not no dining. Other months contain only explicit visit_dates and gaps are unknown. Counts may include repeat records for the same place.",
   "calendarMonths": [
@@ -22,7 +22,7 @@
     "2026-12"
   ],
   "stats": {
-    "rankedPlaces": 613,
+    "rankedPlaces": 614,
     "rankedThisYear": null,
     "weekStreak": null
   },
@@ -9044,8 +9044,8 @@
       ],
       "websiteUrl": "https://www.maruichius.net/",
       "coordinates": {
-        "lat": 41.8231217,
-        "lng": -71.4147826
+        "lat": 41.8231569,
+        "lng": -71.4148008
       },
       "imageUrl": null,
       "name": "Maruichi Japanese Food & Deli",
@@ -12146,7 +12146,7 @@
         "Irish",
         "Cocktail Bar"
       ],
-      "score": 9.893548387096775,
+      "score": 9.896875,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-07-24T02:13:11.207349Z"
@@ -12169,7 +12169,7 @@
         "Cocktail Bar",
         "Bar"
       ],
-      "score": 9.787096774193548,
+      "score": 9.79375,
       "rank": null,
       "dates": [
         "2026-07-05"
@@ -12193,7 +12193,7 @@
       "cuisines": [
         "Bar"
       ],
-      "score": 9.680645161290322,
+      "score": 9.690625,
       "rank": null,
       "dates": [
         "2026-11-21"
@@ -12218,7 +12218,7 @@
         "Irish",
         "Bar"
       ],
-      "score": 9.680645161290322,
+      "score": 9.690625,
       "rank": null,
       "dates": [
         "2026-07-27"
@@ -12244,7 +12244,7 @@
         "Bar Food",
         "International"
       ],
-      "score": 9.467741935483872,
+      "score": 9.484375,
       "rank": null,
       "dates": [
         "2026-01-06"
@@ -12270,7 +12270,7 @@
         "Cocktail Bar",
         "Beer"
       ],
-      "score": 9.361290322580645,
+      "score": 9.38125,
       "rank": null,
       "dates": [
         "2026-01-03"
@@ -12295,7 +12295,7 @@
         "Korean",
         "Bar"
       ],
-      "score": 9.254838709677419,
+      "score": 9.278125,
       "rank": null,
       "dates": [
         "2026-07-25"
@@ -12319,12 +12319,36 @@
       "cuisines": [
         "French"
       ],
-      "score": 9.148387096774194,
+      "score": 9.175,
       "rank": null,
       "dates": [
         "2026-10-18"
       ],
       "firstRankedAt": "2026-10-19T10:07:08.642620Z"
+    },
+    {
+      "key": "the-walnut-room-8853bb45b7",
+      "categories": [
+        "Bar"
+      ],
+      "websiteUrl": "http://thewalnutroompvd.com/?utm_source=gmb&utm_medium=referral",
+      "coordinates": {
+        "lat": 41.8226118,
+        "lng": -71.4054555
+      },
+      "imageUrl": "/images/food/the-walnut-room-8853bb45b7-own-eb868ef6ae.webp",
+      "name": "The Walnut Room",
+      "city": "Providence, RI",
+      "country": "United States",
+      "cuisines": [
+        "Cocktail Bar"
+      ],
+      "score": 9.071875,
+      "rank": null,
+      "dates": [
+        "2026-12-02"
+      ],
+      "firstRankedAt": "2026-12-03T16:45:55.658257Z"
     },
     {
       "key": "loma-e7aed6779f",
@@ -12343,7 +12367,7 @@
       "cuisines": [
         "Cocktail Bar"
       ],
-      "score": 9.041935483870967,
+      "score": 8.96875,
       "rank": null,
       "dates": [
         "2026-09-17"
@@ -12368,7 +12392,7 @@
         "American",
         "Bar"
       ],
-      "score": 8.935483870967742,
+      "score": 8.865625,
       "rank": null,
       "dates": [
         "2026-07-19"
@@ -12394,7 +12418,7 @@
         "Cocktail Bar",
         "Taiwanese"
       ],
-      "score": 8.829032258064515,
+      "score": 8.7625,
       "rank": null,
       "dates": [
         "2026-08-26"
@@ -12419,7 +12443,7 @@
         "British",
         "Gastropub"
       ],
-      "score": 8.72258064516129,
+      "score": 8.659375,
       "rank": null,
       "dates": [
         "2026-07-29"
@@ -12444,7 +12468,7 @@
         "Bar",
         "Fusion"
       ],
-      "score": 8.616129032258065,
+      "score": 8.55625,
       "rank": null,
       "dates": [
         "2026-04-18"
@@ -12468,7 +12492,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 8.509677419354839,
+      "score": 8.453125,
       "rank": null,
       "dates": [
         "2026-08-26"
@@ -12494,7 +12518,7 @@
         "Coffee",
         "Bar"
       ],
-      "score": 8.403225806451612,
+      "score": 8.35,
       "rank": null,
       "dates": [
         "2026-07-09"
@@ -12518,7 +12542,7 @@
       "cuisines": [
         "Bar"
       ],
-      "score": 8.296774193548387,
+      "score": 8.246875,
       "rank": null,
       "dates": [
         "2026-04-04"
@@ -12543,7 +12567,7 @@
         "Bar Food",
         "Korean"
       ],
-      "score": 8.190322580645162,
+      "score": 8.14375,
       "rank": null,
       "dates": [
         "2026-07-24"
@@ -12567,7 +12591,7 @@
       "cuisines": [
         "Cocktail Bar"
       ],
-      "score": 8.083870967741936,
+      "score": 8.040625,
       "rank": null,
       "dates": [
         "2026-08-26"
@@ -12591,7 +12615,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 7.97741935483871,
+      "score": 7.9375,
       "rank": null,
       "dates": [
         "2026-09-11"
@@ -12615,7 +12639,7 @@
       "cuisines": [
         "Pub"
       ],
-      "score": 7.870967741935484,
+      "score": 7.834375,
       "rank": null,
       "dates": [
         "2026-10-04"
@@ -12640,7 +12664,7 @@
         "Pub",
         "Irish"
       ],
-      "score": 7.764516129032258,
+      "score": 7.73125,
       "rank": null,
       "dates": [
         "2026-10-21"
@@ -12664,7 +12688,7 @@
       "cuisines": [
         "Wine Bar"
       ],
-      "score": 7.658064516129032,
+      "score": 7.628125000000001,
       "rank": null,
       "dates": [
         "2026-08-15"
@@ -12688,7 +12712,7 @@
       "cuisines": [
         "Pub"
       ],
-      "score": 7.551612903225807,
+      "score": 7.525,
       "rank": null,
       "dates": [
         "2026-09-05"
@@ -12712,7 +12736,7 @@
       "cuisines": [
         "Sandwiches"
       ],
-      "score": 7.445161290322581,
+      "score": 7.421875,
       "rank": null,
       "dates": [
         "2026-08-13"
@@ -12738,7 +12762,7 @@
         "American",
         "Bar"
       ],
-      "score": 7.338709677419355,
+      "score": 7.31875,
       "rank": null,
       "dates": [
         "2026-08-07"
@@ -12762,7 +12786,7 @@
       "cuisines": [
         "Bar"
       ],
-      "score": 7.232258064516129,
+      "score": 7.215625,
       "rank": null,
       "dates": [
         "2026-08-15"
@@ -12787,7 +12811,7 @@
         "American",
         "Bar"
       ],
-      "score": 7.125806451612903,
+      "score": 7.112500000000001,
       "rank": null,
       "dates": [
         "2026-08-04"
@@ -12811,7 +12835,7 @@
       "cuisines": [
         "Drinks"
       ],
-      "score": 7.019354838709678,
+      "score": 7.009375,
       "rank": null,
       "dates": [
         "2026-07-30"
@@ -12836,7 +12860,7 @@
         "Irish",
         "Bar"
       ],
-      "score": 6.912903225806452,
+      "score": 6.90625,
       "rank": null,
       "dates": [
         "2026-08-01"
@@ -12861,7 +12885,7 @@
         "Beer Bar",
         "Bar"
       ],
-      "score": 6.806451612903226,
+      "score": 6.803125,
       "rank": null,
       "dates": [
         "2026-08-07"
@@ -17323,6 +17347,13 @@
       "count": 1,
       "restaurants": [
         "tacos-el-cochi-a569060f1b"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "count": 1,
+      "restaurants": [
+        "the-walnut-room-8853bb45b7"
       ]
     }
   ]
