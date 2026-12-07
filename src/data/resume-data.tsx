@@ -184,6 +184,17 @@ export const RESUME_DATA = {
   ],
   projects: [
     {
+      title: "Colonist RL",
+      techStack: ["Python", "Reinforcement Learning", "JSettlers"],
+      description:
+        "A Catan AI research toolkit for playing against bots, simulating games, and comparing strategies on matched boards.",
+      link: {
+        label: "Project site",
+        href: "https://charlestang06.github.io/colonist-rl/",
+      },
+      production: true,
+    },
+    {
       title: "MAMS SISO",
       techStack: [
         "ReactJS",
