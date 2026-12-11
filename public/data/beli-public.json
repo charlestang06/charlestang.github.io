@@ -4,7 +4,7 @@
     "handle": "charlestang06",
     "url": "https://beliapp.co/app/charlestang06"
   },
-  "syncedAt": "2026-12-10T04:09:57.893400+00:00",
+  "syncedAt": "2026-12-11T06:36:33.399720+00:00",
   "source": "live",
   "calendarSemantics": "Dining activity recorded on Beli. Retrieved calendar months show the source report through the sync date; gaps mean no recorded activity, not no dining. Other months contain only explicit visit_dates and gaps are unknown. Counts may include repeat records for the same place.",
   "calendarMonths": [
@@ -372,6 +372,7 @@
       "country": "United States",
       "cuisines": [
         "Japanese",
+        "Sushi",
         "Omakase"
       ],
       "score": 9.860260586319217,
@@ -1554,8 +1555,8 @@
       "country": "United States",
       "cuisines": [
         "Chinese",
-        "Cantonese",
-        "Hong Kong Style Cafe"
+        "Hong Kong Style Cafe",
+        "Breakfast"
       ],
       "score": 9.3442996742671,
       "rank": null,
