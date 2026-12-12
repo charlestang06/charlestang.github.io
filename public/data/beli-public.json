@@ -4,7 +4,7 @@
     "handle": "charlestang06",
     "url": "https://beliapp.co/app/charlestang06"
   },
-  "syncedAt": "2026-12-11T06:36:33.399720+00:00",
+  "syncedAt": "2026-12-12T06:33:45.454088+00:00",
   "source": "live",
   "calendarSemantics": "Dining activity recorded on Beli. Retrieved calendar months show the source report through the sync date; gaps mean no recorded activity, not no dining. Other months contain only explicit visit_dates and gaps are unknown. Counts may include repeat records for the same place.",
   "calendarMonths": [
@@ -22,7 +22,7 @@
     "2026-12"
   ],
   "stats": {
-    "rankedPlaces": 624,
+    "rankedPlaces": 625,
     "rankedThisYear": null,
     "weekStreak": null
   },
@@ -74,7 +74,7 @@
         "Korean",
         "Meat"
       ],
-      "score": 9.989250814332248,
+      "score": 9.989285714285714,
       "rank": null,
       "dates": [
         "2026-05-07"
@@ -99,7 +99,7 @@
         "Korean",
         "Barbecue"
       ],
-      "score": 9.978501628664494,
+      "score": 9.978571428571428,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-07-25T15:44:09.396298Z"
@@ -122,7 +122,7 @@
         "Japanese",
         "Meat"
       ],
-      "score": 9.967752442996742,
+      "score": 9.967857142857143,
       "rank": null,
       "dates": [
         "2026-04-16"
@@ -146,7 +146,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 9.967752442996742,
+      "score": 9.967857142857143,
       "rank": null,
       "dates": [
         "2025-12-23"
@@ -172,7 +172,7 @@
         "Tacos",
         "Food Truck"
       ],
-      "score": 9.946254071661238,
+      "score": 9.946428571428571,
       "rank": null,
       "dates": [
         "2025-07-11"
@@ -197,7 +197,7 @@
         "Thai",
         "Laotian"
       ],
-      "score": 9.935504885993485,
+      "score": 9.935714285714285,
       "rank": null,
       "dates": [
         "2025-11-17",
@@ -224,7 +224,7 @@
         "Hong Kong Style Cafe",
         "Dim Sum"
       ],
-      "score": 9.924755700325733,
+      "score": 9.925,
       "rank": null,
       "dates": [
         "2026-02-14"
@@ -248,7 +248,7 @@
       "cuisines": [
         "Portuguese"
       ],
-      "score": 9.91400651465798,
+      "score": 9.914285714285715,
       "rank": null,
       "dates": [
         "2026-08-15"
@@ -272,7 +272,7 @@
       "cuisines": [
         "Cafe"
       ],
-      "score": 9.903257328990229,
+      "score": 9.903571428571428,
       "rank": null,
       "dates": [
         "2026-01-04"
@@ -296,7 +296,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.892508143322475,
+      "score": 9.892857142857142,
       "rank": null,
       "dates": [
         "2026-02-15",
@@ -323,7 +323,7 @@
         "Udon",
         "Noodles"
       ],
-      "score": 9.881758957654723,
+      "score": 9.882142857142858,
       "rank": null,
       "dates": [
         "2026-04-16"
@@ -348,7 +348,7 @@
         "Hawaiian",
         "Poke"
       ],
-      "score": 9.871009771986971,
+      "score": 9.871428571428572,
       "rank": null,
       "dates": [
         "2026-04-18",
@@ -375,7 +375,7 @@
         "Sushi",
         "Omakase"
       ],
-      "score": 9.860260586319217,
+      "score": 9.860714285714286,
       "rank": null,
       "dates": [
         "2026-07-07"
@@ -400,7 +400,7 @@
         "American",
         "Burgers"
       ],
-      "score": 9.849511400651465,
+      "score": 9.85,
       "rank": null,
       "dates": [
         "2026-08-08"
@@ -424,7 +424,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 9.838762214983714,
+      "score": 9.839285714285714,
       "rank": null,
       "dates": [
         "2026-04-03"
@@ -448,7 +448,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 9.828013029315962,
+      "score": 9.82857142857143,
       "rank": null,
       "dates": [
         "2026-09-20"
@@ -473,7 +473,7 @@
         "Italian",
         "American"
       ],
-      "score": 9.817263843648208,
+      "score": 9.817857142857143,
       "rank": null,
       "dates": [
         "2026-08-18"
@@ -497,7 +497,7 @@
       "cuisines": [
         "British"
       ],
-      "score": 9.806514657980456,
+      "score": 9.807142857142857,
       "rank": null,
       "dates": [
         "2026-07-26"
@@ -523,7 +523,7 @@
         "Burgers",
         "Bar"
       ],
-      "score": 9.795765472312704,
+      "score": 9.79642857142857,
       "rank": null,
       "dates": [
         "2026-11-25"
@@ -547,7 +547,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 9.785016286644952,
+      "score": 9.785714285714286,
       "rank": null,
       "dates": [
         "2026-02-17",
@@ -573,7 +573,7 @@
         "Taqueria",
         "Mexican"
       ],
-      "score": 9.785016286644952,
+      "score": 9.785714285714286,
       "rank": null,
       "dates": [
         "2026-03-01",
@@ -600,7 +600,7 @@
         "Chinese",
         "Dumplings"
       ],
-      "score": 9.785016286644952,
+      "score": 9.785714285714286,
       "rank": null,
       "dates": [
         "2026-06-28"
@@ -625,7 +625,7 @@
         "Chinese",
         "Noodles"
       ],
-      "score": 9.785016286644952,
+      "score": 9.785714285714286,
       "rank": null,
       "dates": [
         "2026-04-25"
@@ -651,7 +651,7 @@
         "Argentinian",
         "Gastropub"
       ],
-      "score": 9.785016286644952,
+      "score": 9.785714285714286,
       "rank": null,
       "dates": [
         "2026-01-06"
@@ -677,7 +677,7 @@
         "Contemporary",
         "New England"
       ],
-      "score": 9.731270358306189,
+      "score": 9.732142857142858,
       "rank": null,
       "dates": [
         "2026-11-16"
@@ -702,7 +702,7 @@
         "Chinese",
         "Food Court"
       ],
-      "score": 9.720521172638437,
+      "score": 9.721428571428572,
       "rank": null,
       "dates": [
         "2026-08-09"
@@ -726,7 +726,7 @@
       "cuisines": [
         "Pub"
       ],
-      "score": 9.709771986970685,
+      "score": 9.710714285714285,
       "rank": null,
       "dates": [
         "2026-07-28"
@@ -750,7 +750,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.699022801302931,
+      "score": 9.7,
       "rank": null,
       "dates": [
         "2026-06-27",
@@ -775,7 +775,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.688273615635179,
+      "score": 9.689285714285715,
       "rank": null,
       "dates": [
         "2026-06-15"
@@ -800,7 +800,7 @@
         "British",
         "Pub"
       ],
-      "score": 9.677524429967427,
+      "score": 9.678571428571429,
       "rank": null,
       "dates": [
         "2026-07-26"
@@ -824,7 +824,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 9.666775244299675,
+      "score": 9.667857142857143,
       "rank": null,
       "dates": [
         "2026-08-16"
@@ -849,7 +849,7 @@
         "Italian",
         "Contemporary"
       ],
-      "score": 9.656026058631921,
+      "score": 9.657142857142857,
       "rank": null,
       "dates": [
         "2025-06-23"
@@ -875,7 +875,7 @@
         "Cantonese",
         "Dim Sum"
       ],
-      "score": 9.64527687296417,
+      "score": 9.646428571428572,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-11-17T03:39:26.814028Z"
@@ -897,7 +897,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 9.634527687296417,
+      "score": 9.635714285714286,
       "rank": null,
       "dates": [
         "2026-09-24"
@@ -922,7 +922,7 @@
         "Udon",
         "Japanese"
       ],
-      "score": 9.623778501628664,
+      "score": 9.625,
       "rank": null,
       "dates": [
         "2026-01-31"
@@ -948,7 +948,7 @@
         "Spanish",
         "Bar"
       ],
-      "score": 9.613029315960912,
+      "score": 9.614285714285714,
       "rank": null,
       "dates": [
         "2025-12-26",
@@ -973,7 +973,7 @@
       "cuisines": [
         "Pizza"
       ],
-      "score": 9.60228013029316,
+      "score": 9.603571428571428,
       "rank": null,
       "dates": [
         "2026-06-19"
@@ -999,7 +999,7 @@
         "Dumplings",
         "Shanghainese"
       ],
-      "score": 9.591530944625408,
+      "score": 9.592857142857143,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-07-25T15:44:09.396321Z"
@@ -1022,7 +1022,7 @@
         "Chinese",
         "Noodles"
       ],
-      "score": 9.580781758957654,
+      "score": 9.582142857142857,
       "rank": null,
       "dates": [
         "2026-01-11"
@@ -1047,7 +1047,7 @@
         "Chinese",
         "Cantonese"
       ],
-      "score": 9.570032573289902,
+      "score": 9.571428571428571,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-06-27T12:36:59.858141Z"
@@ -1069,7 +1069,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.55928338762215,
+      "score": 9.560714285714285,
       "rank": null,
       "dates": [
         "2026-01-25"
@@ -1094,7 +1094,7 @@
         "Latin American",
         "Mexican"
       ],
-      "score": 9.548534201954398,
+      "score": 9.55,
       "rank": null,
       "dates": [
         "2026-11-29"
@@ -1119,7 +1119,7 @@
         "Korean",
         "Barbecue"
       ],
-      "score": 9.537785016286644,
+      "score": 9.539285714285715,
       "rank": null,
       "dates": [
         "2026-08-11"
@@ -1143,7 +1143,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.527035830618892,
+      "score": 9.528571428571428,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-11-17T03:39:26.814046Z"
@@ -1167,7 +1167,7 @@
         "Pizza",
         "New England"
       ],
-      "score": 9.51628664495114,
+      "score": 9.517857142857142,
       "rank": null,
       "dates": [
         "2026-10-14"
@@ -1191,7 +1191,7 @@
       "cuisines": [
         "Sandwiches"
       ],
-      "score": 9.505537459283387,
+      "score": 9.507142857142858,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:54:25.746402Z"
@@ -1214,7 +1214,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 9.494788273615635,
+      "score": 9.496428571428572,
       "rank": null,
       "dates": [
         "2026-10-11"
@@ -1238,7 +1238,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 9.484039087947883,
+      "score": 9.485714285714286,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-10-03T01:15:25.188545Z"
@@ -1262,7 +1262,7 @@
         "Salvadoran",
         "Guatemalan"
       ],
-      "score": 9.484039087947883,
+      "score": 9.485714285714286,
       "rank": null,
       "dates": [
         "2026-04-11"
@@ -1287,7 +1287,7 @@
         "Chinese",
         "Hunan"
       ],
-      "score": 9.484039087947883,
+      "score": 9.485714285714286,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:56:05.916773Z"
@@ -1309,7 +1309,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 9.451791530944625,
+      "score": 9.45357142857143,
       "rank": null,
       "dates": [
         "2025-08-12"
@@ -1335,7 +1335,7 @@
         "American",
         "Fast Food"
       ],
-      "score": 9.441042345276873,
+      "score": 9.442857142857143,
       "rank": null,
       "dates": [
         "2026-06-05"
@@ -1360,7 +1360,7 @@
         "Dumplings",
         "Asian"
       ],
-      "score": 9.430293159609121,
+      "score": 9.432142857142857,
       "rank": null,
       "dates": [
         "2026-06-13"
@@ -1385,7 +1385,7 @@
         "Dumplings",
         "Tibetan"
       ],
-      "score": 9.419543973941368,
+      "score": 9.42142857142857,
       "rank": null,
       "dates": [
         "2026-07-04"
@@ -1409,7 +1409,7 @@
       "cuisines": [
         "Taiwanese"
       ],
-      "score": 9.408794788273616,
+      "score": 9.410714285714286,
       "rank": null,
       "dates": [
         "2024-05-05"
@@ -1434,7 +1434,7 @@
         "Chinese",
         "Cantonese"
       ],
-      "score": 9.398045602605864,
+      "score": 9.4,
       "rank": null,
       "dates": [
         "2026-11-21"
@@ -1459,7 +1459,7 @@
         "Italian",
         "Pizza"
       ],
-      "score": 9.38729641693811,
+      "score": 9.389285714285714,
       "rank": null,
       "dates": [
         "2026-07-05"
@@ -1484,7 +1484,7 @@
         "Asian",
         "Fusion"
       ],
-      "score": 9.376547231270358,
+      "score": 9.378571428571428,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:56:05.916852Z"
@@ -1507,7 +1507,7 @@
         "Korean",
         "Barbecue"
       ],
-      "score": 9.365798045602606,
+      "score": 9.367857142857144,
       "rank": null,
       "dates": [
         "2026-07-15"
@@ -1532,7 +1532,7 @@
         "Italian",
         "Pizza"
       ],
-      "score": 9.355048859934854,
+      "score": 9.357142857142858,
       "rank": null,
       "dates": [
         "2026-03-17"
@@ -1558,7 +1558,7 @@
         "Hong Kong Style Cafe",
         "Breakfast"
       ],
-      "score": 9.3442996742671,
+      "score": 9.346428571428572,
       "rank": null,
       "dates": [
         "2026-06-20",
@@ -1583,7 +1583,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 9.333550488599348,
+      "score": 9.335714285714285,
       "rank": null,
       "dates": [
         "2026-07-20"
@@ -1607,7 +1607,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.322801302931596,
+      "score": 9.325,
       "rank": null,
       "dates": [
         "2026-08-27"
@@ -1631,7 +1631,7 @@
       "cuisines": [
         "Japanese"
       ],
-      "score": 9.312052117263844,
+      "score": 9.314285714285715,
       "rank": null,
       "dates": [
         "2026-02-12"
@@ -1657,7 +1657,7 @@
         "Hot Pot",
         "Japanese"
       ],
-      "score": 9.30130293159609,
+      "score": 9.303571428571429,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:56:05.916713Z"
@@ -1680,7 +1680,7 @@
         "Taqueria",
         "Mexican"
       ],
-      "score": 9.290553745928339,
+      "score": 9.292857142857143,
       "rank": null,
       "dates": [
         "2026-04-12"
@@ -1706,7 +1706,7 @@
         "Tacos",
         "Seafood"
       ],
-      "score": 9.279804560260587,
+      "score": 9.282142857142857,
       "rank": null,
       "dates": [
         "2026-06-27"
@@ -1730,7 +1730,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.269055374592835,
+      "score": 9.271428571428572,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-11-17T03:39:26.814161Z"
@@ -1754,7 +1754,7 @@
         "Szechuan",
         "Asian"
       ],
-      "score": 9.258306188925081,
+      "score": 9.260714285714286,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:54:25.746920Z"
@@ -1776,7 +1776,7 @@
       "cuisines": [
         "Vietnamese"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-11-12",
@@ -1803,7 +1803,7 @@
         "Korean",
         "Grill"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-11-17T03:39:26.814096Z"
@@ -1825,7 +1825,7 @@
       "cuisines": [
         "Barbecue"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-11-17T03:39:26.814063Z"
@@ -1848,7 +1848,7 @@
         "New England",
         "Contemporary"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-10-03"
@@ -1874,7 +1874,7 @@
         "Fried Chicken",
         "American"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-10-03T01:13:26.538659Z"
@@ -1897,7 +1897,7 @@
         "Breakfast",
         "Diner"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-10-03T01:08:37.162164Z"
@@ -1919,7 +1919,7 @@
       "cuisines": [
         "Noodles"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-06-06"
@@ -1943,7 +1943,7 @@
       "cuisines": [
         "Japanese"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2024-12-31",
@@ -1969,7 +1969,7 @@
       "cuisines": [
         "Vietnamese"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-01-13"
@@ -1993,7 +1993,7 @@
       "cuisines": [
         "Seafood"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-09-12"
@@ -2019,7 +2019,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-09-08"
@@ -2045,7 +2045,7 @@
         "Taqueria",
         "Tacos"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-08-26"
@@ -2070,7 +2070,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-06-14"
@@ -2095,7 +2095,7 @@
         "Mediterranean",
         "Turkish"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-02-04"
@@ -2119,7 +2119,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-01-16"
@@ -2144,7 +2144,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2026-01-05"
@@ -2170,7 +2170,7 @@
         "Chinese",
         "Asian"
       ],
-      "score": 9.247557003257329,
+      "score": 9.25,
       "rank": null,
       "dates": [
         "2025-11-14"
@@ -2195,7 +2195,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 9.064820846905537,
+      "score": 9.067857142857143,
       "rank": null,
       "dates": [
         "2026-01-31"
@@ -2220,7 +2220,7 @@
         "Mexican",
         "Californian"
       ],
-      "score": 9.054071661237785,
+      "score": 9.057142857142857,
       "rank": null,
       "dates": [
         "2026-06-25"
@@ -2246,7 +2246,7 @@
         "Japanese",
         "Hibachi"
       ],
-      "score": 9.043322475570033,
+      "score": 9.04642857142857,
       "rank": null,
       "dates": [
         "2026-03-22"
@@ -2270,7 +2270,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 9.032573289902281,
+      "score": 9.035714285714286,
       "rank": null,
       "dates": [
         "2026-09-13"
@@ -2296,7 +2296,7 @@
         "Thai",
         "Burmese"
       ],
-      "score": 9.021824104234527,
+      "score": 9.025,
       "rank": null,
       "dates": [
         "2026-10-18"
@@ -2320,7 +2320,7 @@
       "cuisines": [
         "Vietnamese"
       ],
-      "score": 9.011074918566775,
+      "score": 9.014285714285714,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T14:51:59.651369Z"
@@ -2342,7 +2342,7 @@
       "cuisines": [
         "Taiwanese"
       ],
-      "score": 9.000325732899023,
+      "score": 9.003571428571428,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-31T15:24:33.196040Z"
@@ -2366,7 +2366,7 @@
         "Szechuan",
         "Chinese"
       ],
-      "score": 8.98957654723127,
+      "score": 8.992857142857144,
       "rank": null,
       "dates": [
         "2025-04-14"
@@ -2390,7 +2390,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 8.978827361563518,
+      "score": 8.982142857142858,
       "rank": null,
       "dates": [
         "2026-11-13"
@@ -2415,7 +2415,7 @@
         "Korean",
         "Fried Chicken"
       ],
-      "score": 8.978827361563518,
+      "score": 8.982142857142858,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-14T13:36:02.789777Z"
@@ -2439,7 +2439,7 @@
         "Latin American",
         "Breakfast"
       ],
-      "score": 8.978827361563518,
+      "score": 8.982142857142858,
       "rank": null,
       "dates": [
         "2026-01-03"
@@ -2464,7 +2464,7 @@
         "Chinese",
         "Szechuan"
       ],
-      "score": 8.978827361563518,
+      "score": 8.982142857142858,
       "rank": null,
       "dates": [
         "2024-06-04"
@@ -2488,7 +2488,7 @@
       "cuisines": [
         "Seafood"
       ],
-      "score": 8.935830618892508,
+      "score": 8.939285714285715,
       "rank": null,
       "dates": [
         "2026-02-21"
@@ -2513,7 +2513,7 @@
         "Italian",
         "Pizza"
       ],
-      "score": 8.925081433224756,
+      "score": 8.928571428571429,
       "rank": null,
       "dates": [
         "2026-06-04"
@@ -2538,7 +2538,7 @@
         "Pizza",
         "Italian"
       ],
-      "score": 8.914332247557004,
+      "score": 8.917857142857143,
       "rank": null,
       "dates": [
         "2026-06-06"
@@ -2564,7 +2564,7 @@
         "Japanese",
         "Sushi"
       ],
-      "score": 8.90358306188925,
+      "score": 8.907142857142857,
       "rank": null,
       "dates": [
         "2026-06-14"
@@ -2589,7 +2589,7 @@
         "Japanese",
         "Sushi"
       ],
-      "score": 8.892833876221498,
+      "score": 8.896428571428572,
       "rank": null,
       "dates": [
         "2026-11-21"
@@ -2614,7 +2614,7 @@
         "Pizza",
         "Italian"
       ],
-      "score": 8.882084690553746,
+      "score": 8.885714285714286,
       "rank": null,
       "dates": [
         "2026-07-12"
@@ -2638,7 +2638,7 @@
       "cuisines": [
         "Pizza"
       ],
-      "score": 8.871335504885995,
+      "score": 8.875,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T06:09:30.714855Z"
@@ -2662,7 +2662,7 @@
         "Italian",
         "American"
       ],
-      "score": 8.86058631921824,
+      "score": 8.864285714285714,
       "rank": null,
       "dates": [
         "2026-07-02"
@@ -2686,7 +2686,7 @@
       "cuisines": [
         "Pizza"
       ],
-      "score": 8.849837133550489,
+      "score": 8.853571428571428,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-07-18T19:02:47.252244Z"
@@ -2708,7 +2708,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 8.839087947882737,
+      "score": 8.842857142857143,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T06:11:48.871281Z"
@@ -2731,7 +2731,7 @@
         "Thai",
         "Gluten Free"
       ],
-      "score": 8.828338762214983,
+      "score": 8.832142857142857,
       "rank": null,
       "dates": [
         "2024-09-02"
@@ -2755,7 +2755,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 8.817589576547231,
+      "score": 8.821428571428571,
       "rank": null,
       "dates": [
         "2026-07-24"
@@ -2779,7 +2779,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 8.80684039087948,
+      "score": 8.810714285714287,
       "rank": null,
       "dates": [
         "2026-11-24"
@@ -2803,7 +2803,7 @@
       "cuisines": [
         "Taiwanese"
       ],
-      "score": 8.796091205211727,
+      "score": 8.8,
       "rank": null,
       "dates": [
         "2026-08-26"
@@ -2828,7 +2828,7 @@
         "Chinese",
         "Szechuan"
       ],
-      "score": 8.785342019543974,
+      "score": 8.789285714285715,
       "rank": null,
       "dates": [
         "2026-01-09"
@@ -2853,7 +2853,7 @@
         "Japanese",
         "Hawaiian"
       ],
-      "score": 8.774592833876222,
+      "score": 8.778571428571428,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:54:25.746889Z"
@@ -2877,7 +2877,7 @@
         "Sushi",
         "Udon"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-11-15T07:06:01.320920Z"
@@ -2899,7 +2899,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [
         "2026-08-16"
@@ -2924,7 +2924,7 @@
         "Japanese",
         "Izakaya"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [
         "2026-08-08"
@@ -2948,7 +2948,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-06-27T12:36:59.858195Z"
@@ -2972,7 +2972,7 @@
         "Pho",
         "Banh Mi"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [
         "2026-06-17"
@@ -2997,7 +2997,7 @@
         "Korean",
         "Barbecue"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [
         "2026-05-16"
@@ -3021,7 +3021,7 @@
       "cuisines": [
         "Indian"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:50:12.876496Z"
@@ -3044,7 +3044,7 @@
         "American",
         "Grill"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-03T16:04:52.120539Z"
@@ -3067,7 +3067,7 @@
         "Chinese",
         "Shanghainese"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-10-26T16:22:02.851320Z"
@@ -3091,7 +3091,7 @@
         "Chinese",
         "Dumplings"
       ],
-      "score": 8.76384364820847,
+      "score": 8.767857142857142,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-07-07T01:30:18.347962Z"
@@ -3113,7 +3113,7 @@
       "cuisines": [
         "Breakfast"
       ],
-      "score": 8.656351791530945,
+      "score": 8.660714285714286,
       "rank": null,
       "dates": [
         "2026-10-04"
@@ -3138,7 +3138,7 @@
         "American",
         "Burgers"
       ],
-      "score": 8.645602605863193,
+      "score": 8.65,
       "rank": null,
       "dates": [
         "2026-07-09"
@@ -3162,7 +3162,7 @@
       "cuisines": [
         "Burgers"
       ],
-      "score": 8.634853420195439,
+      "score": 8.639285714285714,
       "rank": null,
       "dates": [
         "2025-02-02"
@@ -3186,7 +3186,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 8.624104234527687,
+      "score": 8.628571428571428,
       "rank": null,
       "dates": [
         "2026-05-31"
@@ -3210,7 +3210,7 @@
       "cuisines": [
         "Chinese"
       ],
-      "score": 8.613355048859935,
+      "score": 8.617857142857144,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-27T03:19:40.253674Z"
@@ -3234,7 +3234,7 @@
         "Korean",
         "Chinese"
       ],
-      "score": 8.602605863192183,
+      "score": 8.607142857142858,
       "rank": null,
       "dates": [
         "2026-10-10"
@@ -3258,7 +3258,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 8.59185667752443,
+      "score": 8.596428571428572,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-10-03T01:10:43.897473Z"
@@ -3280,7 +3280,7 @@
       "cuisines": [
         "Chinese"
       ],
-      "score": 8.59185667752443,
+      "score": 8.596428571428572,
       "rank": null,
       "dates": [
         "2026-08-28"
@@ -3306,7 +3306,7 @@
         "Izakaya",
         "Ramen"
       ],
-      "score": 8.59185667752443,
+      "score": 8.596428571428572,
       "rank": null,
       "dates": [
         "2026-08-19"
@@ -3330,7 +3330,7 @@
       "cuisines": [
         "Steakhouse"
       ],
-      "score": 8.59185667752443,
+      "score": 8.596428571428572,
       "rank": null,
       "dates": [
         "2026-05-27"
@@ -3354,7 +3354,7 @@
       "cuisines": [
         "Peruvian"
       ],
-      "score": 8.59185667752443,
+      "score": 8.596428571428572,
       "rank": null,
       "dates": [
         "2024-01-01"
@@ -3378,7 +3378,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 8.59185667752443,
+      "score": 8.596428571428572,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-08-22T15:46:35.980789Z"
@@ -3401,12 +3401,37 @@
         "Chinese",
         "Asian"
       ],
-      "score": 8.527361563517916,
+      "score": 8.532142857142857,
       "rank": null,
       "dates": [
         "2026-10-29"
       ],
       "firstRankedAt": "2026-10-29T22:58:51.684000Z"
+    },
+    {
+      "key": "ciao-ciao-0b41aab17e",
+      "categories": [
+        "Restaurant"
+      ],
+      "websiteUrl": "https://ciaociaopvd.com/",
+      "coordinates": {
+        "lat": 41.8478173,
+        "lng": -71.39540280000001
+      },
+      "imageUrl": "/images/food/ciao-ciao-0b41aab17e-own-790abed120.webp",
+      "name": "Ciao Ciao",
+      "city": "Providence, RI",
+      "country": "United States",
+      "cuisines": [
+        "Italian",
+        "American"
+      ],
+      "score": 8.521428571428572,
+      "rank": null,
+      "dates": [
+        "2026-12-11"
+      ],
+      "firstRankedAt": "2026-12-12T01:52:52.766822Z"
     },
     {
       "key": "upside-pizza-81b94c2a97",
@@ -3425,7 +3450,7 @@
       "cuisines": [
         "Pizza"
       ],
-      "score": 8.516612377850162,
+      "score": 8.510714285714286,
       "rank": null,
       "dates": [
         "2026-05-30"
@@ -3449,7 +3474,7 @@
       "cuisines": [
         "Cantonese"
       ],
-      "score": 8.516612377850162,
+      "score": 8.510714285714286,
       "rank": null,
       "dates": [
         "2026-02-07"
@@ -3473,7 +3498,7 @@
       "cuisines": [
         "Cafe"
       ],
-      "score": 8.516612377850162,
+      "score": 8.510714285714286,
       "rank": null,
       "dates": [
         "2024-08-10"
@@ -3497,7 +3522,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 8.484364820846906,
+      "score": 8.478571428571428,
       "rank": null,
       "dates": [
         "2026-08-05",
@@ -3522,7 +3547,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 8.473615635179153,
+      "score": 8.467857142857143,
       "rank": null,
       "dates": [
         "2026-10-12"
@@ -3547,7 +3572,7 @@
         "Soul Food",
         "Southern"
       ],
-      "score": 8.4628664495114,
+      "score": 8.457142857142857,
       "rank": null,
       "dates": [
         "2026-03-15"
@@ -3571,7 +3596,7 @@
       "cuisines": [
         "Burmese"
       ],
-      "score": 8.452117263843649,
+      "score": 8.446428571428571,
       "rank": null,
       "dates": [
         "2025-06-10"
@@ -3596,7 +3621,7 @@
         "Chinese",
         "Noodles"
       ],
-      "score": 8.441368078175897,
+      "score": 8.435714285714285,
       "rank": null,
       "dates": [
         "2026-05-03"
@@ -3620,7 +3645,7 @@
       "cuisines": [
         "Chinese"
       ],
-      "score": 8.430618892508143,
+      "score": 8.425,
       "rank": null,
       "dates": [
         "2026-12-05"
@@ -3646,7 +3671,7 @@
         "Dim Sum",
         "Chinese"
       ],
-      "score": 8.419869706840391,
+      "score": 8.414285714285715,
       "rank": null,
       "dates": [
         "2026-06-19"
@@ -3671,7 +3696,7 @@
         "Chinese",
         "Hot Pot"
       ],
-      "score": 8.409120521172639,
+      "score": 8.403571428571428,
       "rank": null,
       "dates": [
         "2026-07-01"
@@ -3695,7 +3720,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 8.398371335504887,
+      "score": 8.392857142857142,
       "rank": null,
       "dates": [
         "2026-06-30"
@@ -3720,7 +3745,7 @@
         "Chinese",
         "Cantonese"
       ],
-      "score": 8.387622149837133,
+      "score": 8.382142857142856,
       "rank": null,
       "dates": [
         "2026-06-13"
@@ -3744,7 +3769,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 8.376872964169381,
+      "score": 8.371428571428572,
       "rank": null,
       "dates": [
         "2026-10-16"
@@ -3769,7 +3794,7 @@
         "Asian Fusion",
         "Southeast Asian"
       ],
-      "score": 8.36612377850163,
+      "score": 8.360714285714286,
       "rank": null,
       "dates": [
         "2026-06-24"
@@ -3793,7 +3818,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 8.355374592833876,
+      "score": 8.35,
       "rank": null,
       "dates": [
         "2026-03-29"
@@ -3818,7 +3843,7 @@
         "Chinese",
         "Barbecue"
       ],
-      "score": 8.344625407166124,
+      "score": 8.339285714285714,
       "rank": null,
       "dates": [
         "2026-02-05"
@@ -3843,7 +3868,7 @@
         "Japanese",
         "Izakaya"
       ],
-      "score": 8.333876221498372,
+      "score": 8.32857142857143,
       "rank": null,
       "dates": [
         "2026-07-05"
@@ -3868,7 +3893,7 @@
         "Korean",
         "Soup"
       ],
-      "score": 8.32312703583062,
+      "score": 8.317857142857143,
       "rank": null,
       "dates": [
         "2026-02-27"
@@ -3893,7 +3918,7 @@
         "Korean",
         "Barbecue"
       ],
-      "score": 8.312377850162866,
+      "score": 8.307142857142857,
       "rank": null,
       "dates": [
         "2026-09-21"
@@ -3918,7 +3943,7 @@
         "Italian",
         "Pizza"
       ],
-      "score": 8.312377850162866,
+      "score": 8.307142857142857,
       "rank": null,
       "dates": [
         "2026-06-20"
@@ -3943,7 +3968,7 @@
         "Pizza",
         "Italian"
       ],
-      "score": 8.312377850162866,
+      "score": 8.307142857142857,
       "rank": null,
       "dates": [
         "2026-03-14"
@@ -3967,7 +3992,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 8.312377850162866,
+      "score": 8.307142857142857,
       "rank": null,
       "dates": [
         "2024-11-24"
@@ -3992,7 +4017,7 @@
         "Japanese",
         "Ramen"
       ],
-      "score": 8.269381107491856,
+      "score": 8.264285714285714,
       "rank": null,
       "dates": [
         "2024-07-06"
@@ -4016,7 +4041,7 @@
       "cuisines": [
         "Bar Food"
       ],
-      "score": 8.258631921824104,
+      "score": 8.253571428571428,
       "rank": null,
       "dates": [
         "2025-01-15",
@@ -4041,7 +4066,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 8.247882736156352,
+      "score": 8.242857142857144,
       "rank": null,
       "dates": [
         "2026-03-29"
@@ -4067,7 +4092,7 @@
         "Tapas",
         "Wine Bar"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2026-11-27"
@@ -4091,7 +4116,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2025-01-22"
@@ -4116,7 +4141,7 @@
         "Burgers",
         "Fast Food"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2026-10-09"
@@ -4140,7 +4165,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2025-02-08"
@@ -4165,7 +4190,7 @@
         "Burgers",
         "Fast Food"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2025-09-26"
@@ -4190,7 +4215,7 @@
         "Chinese",
         "Noodles"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T14:51:59.651402Z"
@@ -4212,7 +4237,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2026-01-14"
@@ -4236,7 +4261,7 @@
       "cuisines": [
         "Taiwanese"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2026-07-04"
@@ -4262,7 +4287,7 @@
         "Shanghainese",
         "Dumplings"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2026-06-19"
@@ -4287,7 +4312,7 @@
         "Mexican",
         "Taqueria"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [
         "2026-02-12"
@@ -4312,7 +4337,7 @@
         "Chicken",
         "Fried Chicken"
       ],
-      "score": 8.237133550488599,
+      "score": 8.232142857142858,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:50:12.876573Z"
@@ -4335,7 +4360,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 8.118892508143322,
+      "score": 8.114285714285714,
       "rank": null,
       "dates": [
         "2026-02-15"
@@ -4360,13 +4385,38 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 8.10814332247557,
+      "score": 8.103571428571428,
       "rank": null,
       "dates": [
         "2026-02-13",
         "2026-05-08"
       ],
       "firstRankedAt": "2026-05-09T00:19:00.558427Z"
+    },
+    {
+      "key": "amy-s-place-1d0bcb5cda",
+      "categories": [
+        "Restaurant"
+      ],
+      "websiteUrl": "http://www.amysplaceri.com/",
+      "coordinates": {
+        "lat": 41.8195837,
+        "lng": -71.3990281
+      },
+      "imageUrl": "/images/food/amy-s-place-1d0bcb5cda-own-de6eaec32b.webp",
+      "name": "Amy's Place",
+      "city": "Providence, RI",
+      "country": "United States",
+      "cuisines": [
+        "Breakfast"
+      ],
+      "score": 8.092857142857143,
+      "rank": null,
+      "dates": [
+        "2026-10-01",
+        "2026-12-10"
+      ],
+      "firstRankedAt": "2026-12-11T17:07:52.622886Z"
     },
     {
       "key": "red-pepper-ac0c0e32a7",
@@ -4386,7 +4436,7 @@
         "Chinese",
         "Szechuan"
       ],
-      "score": 8.097394136807818,
+      "score": 8.092857142857143,
       "rank": null,
       "dates": [
         "2024-05-08"
@@ -4411,7 +4461,7 @@
         "Laotian",
         "Pho"
       ],
-      "score": 8.097394136807818,
+      "score": 8.092857142857143,
       "rank": null,
       "dates": [
         "2026-11-20"
@@ -4435,7 +4485,7 @@
       "cuisines": [
         "Vietnamese"
       ],
-      "score": 8.097394136807818,
+      "score": 8.092857142857143,
       "rank": null,
       "dates": [
         "2026-11-07"
@@ -4460,7 +4510,7 @@
         "American",
         "Breakfast"
       ],
-      "score": 8.097394136807818,
+      "score": 8.092857142857143,
       "rank": null,
       "dates": [
         "2026-09-26"
@@ -4484,7 +4534,7 @@
       "cuisines": [
         "Chinese"
       ],
-      "score": 8.097394136807818,
+      "score": 8.092857142857143,
       "rank": null,
       "dates": [
         "2026-06-09"
@@ -4512,7 +4562,7 @@
         "Soups",
         "Vietnamese"
       ],
-      "score": 8.097394136807818,
+      "score": 8.092857142857143,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-07T23:47:30.299656Z"
@@ -4535,7 +4585,7 @@
         "Bakery",
         "Chinese"
       ],
-      "score": 8.097394136807818,
+      "score": 8.092857142857143,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-07-08T05:00:33.909614Z"
@@ -4558,7 +4608,7 @@
         "Dumplings",
         "Chinese"
       ],
-      "score": 8.02214983713355,
+      "score": 8.007142857142856,
       "rank": null,
       "dates": [
         "2026-06-06"
@@ -4582,7 +4632,7 @@
       "cuisines": [
         "Dumplings"
       ],
-      "score": 8.011400651465799,
+      "score": 7.996428571428572,
       "rank": null,
       "dates": [
         "2025-11-21"
@@ -4607,7 +4657,7 @@
         "Donuts",
         "Breakfast"
       ],
-      "score": 8.000651465798045,
+      "score": 7.985714285714286,
       "rank": null,
       "dates": [
         "2024-02-27"
@@ -4631,7 +4681,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 7.989902280130293,
+      "score": 7.975,
       "rank": null,
       "dates": [
         "2026-04-09"
@@ -4656,7 +4706,7 @@
         "Chinese",
         "Noodles"
       ],
-      "score": 7.979153094462541,
+      "score": 7.964285714285714,
       "rank": null,
       "dates": [
         "2025-11-19"
@@ -4682,7 +4732,7 @@
         "Sichuan",
         "Chinese"
       ],
-      "score": 7.968403908794788,
+      "score": 7.953571428571429,
       "rank": null,
       "dates": [
         "2026-09-01"
@@ -4707,7 +4757,7 @@
         "Chinese",
         "Noodles"
       ],
-      "score": 7.957654723127035,
+      "score": 7.942857142857143,
       "rank": null,
       "dates": [
         "2026-06-13"
@@ -4731,7 +4781,7 @@
       "cuisines": [
         "Chinese"
       ],
-      "score": 7.946905537459283,
+      "score": 7.932142857142857,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T06:09:07.281768Z"
@@ -4755,7 +4805,7 @@
         "Taiwanese",
         "Chinese"
       ],
-      "score": 7.9361563517915314,
+      "score": 7.921428571428571,
       "rank": null,
       "dates": [
         "2026-11-01"
@@ -4780,7 +4830,7 @@
         "Chinese",
         "Sichuan"
       ],
-      "score": 7.925407166123779,
+      "score": 7.9107142857142865,
       "rank": null,
       "dates": [
         "2026-04-05"
@@ -4806,7 +4856,7 @@
         "Udon",
         "Noodles"
       ],
-      "score": 7.914657980456026,
+      "score": 7.9,
       "rank": null,
       "dates": [
         "2026-05-26"
@@ -4832,7 +4882,7 @@
         "Ramen",
         "Noodles"
       ],
-      "score": 7.903908794788274,
+      "score": 7.889285714285714,
       "rank": null,
       "dates": [
         "2026-11-27"
@@ -4857,7 +4907,7 @@
         "American",
         "Pub"
       ],
-      "score": 7.893159609120522,
+      "score": 7.878571428571428,
       "rank": null,
       "dates": [
         "2026-05-14"
@@ -4883,7 +4933,7 @@
         "Contemporary",
         "Asian Fusion"
       ],
-      "score": 7.882410423452769,
+      "score": 7.867857142857143,
       "rank": null,
       "dates": [
         "2026-11-25"
@@ -4908,7 +4958,7 @@
         "Vietnamese",
         "Banh Mi"
       ],
-      "score": 7.882410423452769,
+      "score": 7.867857142857143,
       "rank": null,
       "dates": [
         "2026-08-01"
@@ -4932,7 +4982,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 7.882410423452769,
+      "score": 7.867857142857143,
       "rank": null,
       "dates": [
         "2026-04-22",
@@ -4958,7 +5008,7 @@
         "Noodles",
         "Thai"
       ],
-      "score": 7.882410423452769,
+      "score": 7.867857142857143,
       "rank": null,
       "dates": [
         "2025-12-30"
@@ -4983,7 +5033,7 @@
         "Portuguese",
         "Guatemalan"
       ],
-      "score": 7.839413680781759,
+      "score": 7.825,
       "rank": null,
       "dates": [
         "2026-09-23"
@@ -5008,7 +5058,7 @@
         "Japanese",
         "Ramen"
       ],
-      "score": 7.8286644951140065,
+      "score": 7.814285714285715,
       "rank": null,
       "dates": [
         "2026-08-02"
@@ -5032,7 +5082,7 @@
       "cuisines": [
         "Burgers"
       ],
-      "score": 7.817915309446255,
+      "score": 7.803571428571429,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T06:10:56.508024Z"
@@ -5055,7 +5105,7 @@
         "Beer Garden",
         "Latin American"
       ],
-      "score": 7.807166123778502,
+      "score": 7.792857142857143,
       "rank": null,
       "dates": [
         "2026-01-02"
@@ -5080,7 +5130,7 @@
         "Middle Eastern",
         "Mediterranean"
       ],
-      "score": 7.796416938110749,
+      "score": 7.7821428571428575,
       "rank": null,
       "dates": [
         "2026-07-28"
@@ -5106,7 +5156,7 @@
         "Ice Cream",
         "American"
       ],
-      "score": 7.785667752442997,
+      "score": 7.771428571428571,
       "rank": null,
       "dates": [
         "2024-06-29"
@@ -5130,7 +5180,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 7.774918566775245,
+      "score": 7.760714285714286,
       "rank": null,
       "dates": [
         "2026-08-31"
@@ -5155,7 +5205,7 @@
         "Venezuelan",
         "Peruvian"
       ],
-      "score": 7.764169381107492,
+      "score": 7.75,
       "rank": null,
       "dates": [
         "2026-10-17"
@@ -5181,7 +5231,7 @@
         "Brunch",
         "Gluten Free"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [
         "2026-10-01"
@@ -5205,7 +5255,7 @@
       "cuisines": [
         "Dumplings"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T14:51:59.651435Z"
@@ -5228,7 +5278,7 @@
         "Italian",
         "Japanese"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T06:08:05.919687Z"
@@ -5250,7 +5300,7 @@
       "cuisines": [
         "Seafood"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [
         "2026-09-12"
@@ -5276,7 +5326,7 @@
         "Burgers",
         "Pizza"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [
         "2026-08-24"
@@ -5302,7 +5352,7 @@
         "American",
         "Middle Eastern"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [
         "2025-06-21"
@@ -5327,7 +5377,7 @@
         "Breakfast",
         "American"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [
         "2026-02-22"
@@ -5351,7 +5401,7 @@
       "cuisines": [
         "Seafood"
       ],
-      "score": 7.753420195439739,
+      "score": 7.739285714285714,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-31T15:23:59.415460Z"
@@ -5375,7 +5425,7 @@
         "Bistro",
         "Quebecois"
       ],
-      "score": 7.66742671009772,
+      "score": 7.6535714285714285,
       "rank": null,
       "dates": [
         "2026-10-23"
@@ -5399,7 +5449,7 @@
       "cuisines": [
         "Burgers"
       ],
-      "score": 7.656677524429968,
+      "score": 7.642857142857142,
       "rank": null,
       "dates": [
         "2026-07-27"
@@ -5423,7 +5473,7 @@
       "cuisines": [
         "British"
       ],
-      "score": 7.645928338762215,
+      "score": 7.632142857142857,
       "rank": null,
       "dates": [
         "2026-07-29"
@@ -5449,36 +5499,12 @@
         "American",
         "Burgers"
       ],
-      "score": 7.635179153094462,
+      "score": 7.621428571428572,
       "rank": null,
       "dates": [
         "2026-04-30"
       ],
       "firstRankedAt": "2026-05-01T04:12:15.946509Z"
-    },
-    {
-      "key": "amy-s-place-1d0bcb5cda",
-      "categories": [
-        "Restaurant"
-      ],
-      "websiteUrl": "http://www.amysplaceri.com/",
-      "coordinates": {
-        "lat": 41.8195837,
-        "lng": -71.3990281
-      },
-      "imageUrl": "/images/food/amy-s-place-1d0bcb5cda-own-de6eaec32b.webp",
-      "name": "Amy's Place",
-      "city": "Providence, RI",
-      "country": "United States",
-      "cuisines": [
-        "Breakfast"
-      ],
-      "score": 7.62442996742671,
-      "rank": null,
-      "dates": [
-        "2026-10-01"
-      ],
-      "firstRankedAt": "2026-10-01T14:31:31.908193Z"
     },
     {
       "key": "the-east-end-4c5e99f58f",
@@ -5499,7 +5525,7 @@
         "Burgers",
         "Drinks"
       ],
-      "score": 7.6136807817589585,
+      "score": 7.610714285714286,
       "rank": null,
       "dates": [
         "2026-09-30"
@@ -5524,7 +5550,7 @@
         "Burgers",
         "American"
       ],
-      "score": 7.602931596091205,
+      "score": 7.6,
       "rank": null,
       "dates": [
         "2026-10-12"
@@ -5549,7 +5575,7 @@
         "Breakfast",
         "Hawaiian"
       ],
-      "score": 7.592182410423453,
+      "score": 7.589285714285714,
       "rank": null,
       "dates": [
         "2025-01-04"
@@ -5571,7 +5597,7 @@
       "city": "San Francisco, CA",
       "country": "United States",
       "cuisines": [],
-      "score": 7.581433224755701,
+      "score": 7.578571428571429,
       "rank": null,
       "dates": [
         "2026-05-03"
@@ -5595,7 +5621,7 @@
       "cuisines": [
         "Food Court"
       ],
-      "score": 7.570684039087948,
+      "score": 7.567857142857143,
       "rank": null,
       "dates": [
         "2024-09-01"
@@ -5619,7 +5645,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 7.559934853420195,
+      "score": 7.557142857142857,
       "rank": null,
       "dates": [
         "2024-11-18"
@@ -5643,7 +5669,7 @@
       "cuisines": [
         "Bagels"
       ],
-      "score": 7.549185667752443,
+      "score": 7.546428571428571,
       "rank": null,
       "dates": [
         "2026-05-28"
@@ -5667,7 +5693,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 7.538436482084691,
+      "score": 7.5357142857142865,
       "rank": null,
       "dates": [
         "2024-08-16"
@@ -5691,7 +5717,7 @@
       "cuisines": [
         "Poke"
       ],
-      "score": 7.527687296416938,
+      "score": 7.525,
       "rank": null,
       "dates": [
         "2026-04-15"
@@ -5715,7 +5741,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 7.527687296416938,
+      "score": 7.525,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-07T23:48:34.547878Z"
@@ -5737,7 +5763,7 @@
       "cuisines": [
         "Japanese"
       ],
-      "score": 7.5061889250814335,
+      "score": 7.503571428571429,
       "rank": null,
       "dates": [
         "2026-04-18"
@@ -5762,7 +5788,7 @@
         "American",
         "Barbecue"
       ],
-      "score": 7.495439739413681,
+      "score": 7.492857142857143,
       "rank": null,
       "dates": [
         "2026-08-25"
@@ -5787,7 +5813,7 @@
         "Japanese",
         "Fast Food"
       ],
-      "score": 7.495439739413681,
+      "score": 7.492857142857143,
       "rank": null,
       "dates": [
         "2026-05-13"
@@ -5812,7 +5838,7 @@
         "Spanish",
         "Tapas"
       ],
-      "score": 7.495439739413681,
+      "score": 7.492857142857143,
       "rank": null,
       "dates": [
         "2026-03-31"
@@ -5836,7 +5862,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 7.495439739413681,
+      "score": 7.492857142857143,
       "rank": null,
       "dates": [
         "2025-09-13"
@@ -5862,7 +5888,7 @@
         "Japanese",
         "Asian Fusion"
       ],
-      "score": 7.452442996742671,
+      "score": 7.45,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-09-25T06:08:47.953721Z"
@@ -5885,7 +5911,7 @@
         "American",
         "Pizza"
       ],
-      "score": 7.441693811074918,
+      "score": 7.439285714285715,
       "rank": null,
       "dates": [
         "2026-06-21"
@@ -5911,7 +5937,7 @@
         "French",
         "Steakhouse"
       ],
-      "score": 7.430944625407166,
+      "score": 7.428571428571429,
       "rank": null,
       "dates": [
         "2026-10-31"
@@ -5936,7 +5962,7 @@
         "Italian",
         "Pizza"
       ],
-      "score": 7.430944625407166,
+      "score": 7.428571428571429,
       "rank": null,
       "dates": [
         "2026-08-18"
@@ -5960,7 +5986,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 7.430944625407166,
+      "score": 7.428571428571429,
       "rank": null,
       "dates": [
         "2026-08-01"
@@ -5986,7 +6012,7 @@
         "Ramen",
         "Asian"
       ],
-      "score": 7.430944625407166,
+      "score": 7.428571428571429,
       "rank": null,
       "dates": [
         "2023-10-13"
@@ -6010,7 +6036,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 7.430944625407166,
+      "score": 7.428571428571429,
       "rank": null,
       "dates": [
         "2025-05-26"
@@ -6034,7 +6060,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 7.430944625407166,
+      "score": 7.428571428571429,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-07T23:48:34.548014Z"
@@ -6057,7 +6083,7 @@
         "Italian",
         "Pizza"
       ],
-      "score": 7.366449511400651,
+      "score": 7.364285714285714,
       "rank": null,
       "dates": [
         "2026-06-25"
@@ -6083,7 +6109,7 @@
         "Seafood",
         "New England"
       ],
-      "score": 7.355700325732899,
+      "score": 7.353571428571429,
       "rank": null,
       "dates": [
         "2026-12-06"
@@ -6109,7 +6135,7 @@
         "Banh Mi",
         "Sandwiches"
       ],
-      "score": 7.344951140065147,
+      "score": 7.342857142857143,
       "rank": null,
       "dates": [
         "2026-06-28"
@@ -6135,7 +6161,7 @@
         "Seafood",
         "Italian"
       ],
-      "score": 7.334201954397394,
+      "score": 7.332142857142857,
       "rank": null,
       "dates": [
         "2026-11-16"
@@ -6159,7 +6185,7 @@
       "cuisines": [
         "Nepalese"
       ],
-      "score": 7.323452768729641,
+      "score": 7.321428571428571,
       "rank": null,
       "dates": [
         "2025-07-01"
@@ -6185,7 +6211,7 @@
         "Japanese",
         "Noodles"
       ],
-      "score": 7.323452768729641,
+      "score": 7.321428571428571,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-09-20T00:52:25.921901Z"
@@ -6209,7 +6235,7 @@
         "Japanese",
         "Asian"
       ],
-      "score": 7.323452768729641,
+      "score": 7.321428571428571,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-07-07T01:06:27.088504Z"
@@ -6231,7 +6257,7 @@
       "cuisines": [
         "Delicatessen"
       ],
-      "score": 7.291205211726385,
+      "score": 7.289285714285715,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-01-26T04:50:12.876644Z"
@@ -6253,7 +6279,7 @@
       "cuisines": [
         "Seafood"
       ],
-      "score": 7.280456026058632,
+      "score": 7.2785714285714285,
       "rank": null,
       "dates": [
         "2024-07-16"
@@ -6278,7 +6304,7 @@
         "Chinese",
         "Noodles"
       ],
-      "score": 7.26970684039088,
+      "score": 7.267857142857142,
       "rank": null,
       "dates": [
         "2026-10-12"
@@ -6302,7 +6328,7 @@
       "cuisines": [
         "Sandwiches"
       ],
-      "score": 7.258957654723127,
+      "score": 7.257142857142857,
       "rank": null,
       "dates": [
         "2026-01-12"
@@ -6326,7 +6352,7 @@
       "cuisines": [
         "Pizza"
       ],
-      "score": 7.248208469055374,
+      "score": 7.246428571428572,
       "rank": null,
       "dates": [
         "2024-08-08"
@@ -6351,7 +6377,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 7.237459283387622,
+      "score": 7.235714285714286,
       "rank": null,
       "dates": [
         "2026-05-04"
@@ -6377,7 +6403,7 @@
         "Breakfast",
         "Diner"
       ],
-      "score": 7.22671009771987,
+      "score": 7.225,
       "rank": null,
       "dates": [
         "2026-03-21"
@@ -6401,7 +6427,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 7.215960912052117,
+      "score": 7.214285714285714,
       "rank": null,
       "dates": [
         "2026-03-20"
@@ -6426,7 +6452,7 @@
         "Japanese",
         "American"
       ],
-      "score": 7.2052117263843645,
+      "score": 7.203571428571429,
       "rank": null,
       "dates": [
         "2026-11-07"
@@ -6450,7 +6476,7 @@
       "cuisines": [
         "Bubble Tea"
       ],
-      "score": 7.1944625407166125,
+      "score": 7.192857142857143,
       "rank": null,
       "dates": [
         "2026-02-21"
@@ -6474,7 +6500,7 @@
       "cuisines": [
         "Sushi"
       ],
-      "score": 7.1837133550488605,
+      "score": 7.182142857142857,
       "rank": null,
       "dates": [
         "2026-04-15"
@@ -6498,7 +6524,7 @@
       "cuisines": [
         "Sushi"
       ],
-      "score": 7.172964169381108,
+      "score": 7.171428571428572,
       "rank": null,
       "dates": [
         "2026-10-08"
@@ -6522,7 +6548,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 7.162214983713355,
+      "score": 7.1607142857142865,
       "rank": null,
       "dates": [
         "2026-07-14"
@@ -6546,7 +6572,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 7.151465798045603,
+      "score": 7.15,
       "rank": null,
       "dates": [
         "2026-06-29"
@@ -6570,7 +6596,7 @@
       "cuisines": [
         "Korean"
       ],
-      "score": 7.14071661237785,
+      "score": 7.139285714285714,
       "rank": null,
       "dates": [
         "2026-06-26"
@@ -6596,7 +6622,7 @@
         "Ramen",
         "Thai"
       ],
-      "score": 7.14071661237785,
+      "score": 7.139285714285714,
       "rank": null,
       "dates": [
         "2026-02-13"
@@ -6621,7 +6647,7 @@
         "Chinese",
         "Dumplings"
       ],
-      "score": 7.14071661237785,
+      "score": 7.139285714285714,
       "rank": null,
       "dates": [
         "2025-06-14"
@@ -6646,7 +6672,7 @@
         "Coffee",
         "Greek"
       ],
-      "score": 7.14071661237785,
+      "score": 7.139285714285714,
       "rank": null,
       "dates": [
         "2025-12-17"
@@ -6670,7 +6696,7 @@
       "cuisines": [
         "Coffee"
       ],
-      "score": 7.14071661237785,
+      "score": 7.139285714285714,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-07-07T01:06:17.168859Z"
@@ -6693,7 +6719,7 @@
         "Fried Chicken",
         "Fast Food"
       ],
-      "score": 7.0869706840390885,
+      "score": 7.085714285714285,
       "rank": null,
       "dates": [
         "2026-04-25"
@@ -6719,7 +6745,7 @@
         "Cafe",
         "Sandwiches"
       ],
-      "score": 7.076221498371336,
+      "score": 7.075,
       "rank": null,
       "dates": [
         "2026-09-03"
@@ -6743,7 +6769,7 @@
       "cuisines": [
         "Mediterranean"
       ],
-      "score": 7.065472312703584,
+      "score": 7.064285714285715,
       "rank": null,
       "dates": [
         "2026-08-27"
@@ -6768,7 +6794,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 7.054723127035831,
+      "score": 7.053571428571429,
       "rank": null,
       "dates": [
         "2026-08-07"
@@ -6792,7 +6818,7 @@
       "cuisines": [
         "Burgers"
       ],
-      "score": 7.043973941368078,
+      "score": 7.042857142857143,
       "rank": null,
       "dates": [
         "2026-07-05"
@@ -6817,7 +6843,7 @@
         "Hawaiian",
         "Sushi"
       ],
-      "score": 7.033224755700326,
+      "score": 7.0321428571428575,
       "rank": null,
       "dates": [
         "2026-04-16"
@@ -6842,7 +6868,7 @@
         "Burgers",
         "American"
       ],
-      "score": 7.022475570032574,
+      "score": 7.021428571428571,
       "rank": null,
       "dates": [
         "2026-06-21"
@@ -6867,7 +6893,7 @@
         "American",
         "Burgers"
       ],
-      "score": 7.011726384364821,
+      "score": 7.010714285714286,
       "rank": null,
       "dates": [
         "2026-10-17"
@@ -6892,7 +6918,7 @@
         "Burgers",
         "Tacos"
       ],
-      "score": 7.000977198697068,
+      "score": 7.0,
       "rank": null,
       "dates": [
         "2026-04-17"
@@ -6917,7 +6943,7 @@
         "Californian",
         "American"
       ],
-      "score": 6.990228013029316,
+      "score": 6.989285714285714,
       "rank": null,
       "dates": [
         "2026-03-01"
@@ -6941,7 +6967,7 @@
       "cuisines": [
         "Poke"
       ],
-      "score": 6.979478827361564,
+      "score": 6.978571428571429,
       "rank": null,
       "dates": [
         "2026-03-18"
@@ -6965,7 +6991,7 @@
       "cuisines": [
         "Cafe"
       ],
-      "score": 6.968729641693811,
+      "score": 6.967857142857143,
       "rank": null,
       "dates": [
         "2026-03-08"
@@ -6989,7 +7015,7 @@
       "cuisines": [
         "Pizza"
       ],
-      "score": 6.957980456026059,
+      "score": 6.957142857142857,
       "rank": null,
       "dates": [
         "2026-03-01"
@@ -7013,7 +7039,7 @@
       "cuisines": [
         "Thai"
       ],
-      "score": 6.947231270358307,
+      "score": 6.946428571428571,
       "rank": null,
       "dates": [
         "2026-02-07"
@@ -7038,7 +7064,7 @@
         "Mexican",
         "Tacos"
       ],
-      "score": 6.947231270358307,
+      "score": 6.946428571428571,
       "rank": null,
       "dates": [
         "2026-01-19"
@@ -7063,7 +7089,7 @@
         "Japanese",
         "Udon"
       ],
-      "score": 6.925732899022801,
+      "score": 6.925000000000001,
       "rank": null,
       "dates": [
         "2026-03-13"
@@ -7089,7 +7115,7 @@
         "Soul Food",
         "American"
       ],
-      "score": 6.914983713355049,
+      "score": 6.914285714285715,
       "rank": null,
       "dates": [
         "2026-07-12"
@@ -7114,7 +7140,7 @@
         "Chinese",
         "Cantonese"
       ],
-      "score": 6.914983713355049,
+      "score": 6.914285714285715,
       "rank": null,
       "dates": [
         "2026-02-18"
@@ -7138,7 +7164,7 @@
       "cuisines": [
         "Fried Chicken"
       ],
-      "score": 6.914983713355049,
+      "score": 6.914285714285715,
       "rank": null,
       "dates": [
         "2026-01-05"
@@ -7162,7 +7188,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 6.8827361563517915,
+      "score": 6.882142857142858,
       "rank": null,
       "dates": [
         "2025-10-17"
@@ -7187,7 +7213,7 @@
         "Chinese",
         "Taiwanese"
       ],
-      "score": 6.8719869706840395,
+      "score": 6.871428571428572,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-08-08T00:26:56.495502Z"
@@ -7210,7 +7236,7 @@
         "Chinese",
         "Sichuan"
       ],
-      "score": 6.861237785016287,
+      "score": 6.860714285714286,
       "rank": null,
       "dates": [
         "2023-05-06"
@@ -7235,7 +7261,7 @@
         "Chinese",
         "Shanghainese"
       ],
-      "score": 6.850488599348534,
+      "score": 6.85,
       "rank": null,
       "dates": [
         "2026-05-23"
@@ -7259,7 +7285,7 @@
       "cuisines": [
         "Italian"
       ],
-      "score": 6.839739413680782,
+      "score": 6.839285714285714,
       "rank": null,
       "dates": [
         "2026-09-03"
@@ -7284,7 +7310,7 @@
         "Shanghainese",
         "Chinese"
       ],
-      "score": 6.82899022801303,
+      "score": 6.828571428571429,
       "rank": null,
       "dates": [
         "2026-06-16",
@@ -7309,7 +7335,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 6.818241042345277,
+      "score": 6.817857142857143,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-30T18:25:38.600069Z"
@@ -7331,7 +7357,7 @@
       "cuisines": [
         "Canadian"
       ],
-      "score": 6.807491856677524,
+      "score": 6.807142857142857,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-31T15:25:16.419444Z"
@@ -7353,7 +7379,7 @@
       "cuisines": [
         "Hawaiian"
       ],
-      "score": 6.796742671009772,
+      "score": 6.796428571428572,
       "rank": null,
       "dates": [
         "2025-01-07"
@@ -7379,7 +7405,7 @@
         "Barbecue",
         "Chinese"
       ],
-      "score": 6.78599348534202,
+      "score": 6.7857142857142865,
       "rank": null,
       "dates": [
         "2024-08-10"
@@ -7406,7 +7432,7 @@
         "Ukrainian",
         "Jewish"
       ],
-      "score": 6.7752442996742674,
+      "score": 6.775,
       "rank": null,
       "dates": [
         "2026-02-14"
@@ -7432,7 +7458,7 @@
         "Bakery",
         "Dim Sum"
       ],
-      "score": 6.764495114006515,
+      "score": 6.764285714285714,
       "rank": null,
       "dates": [
         "2026-02-18"
@@ -7456,7 +7482,7 @@
       "cuisines": [
         "Mexican"
       ],
-      "score": 6.753745928338763,
+      "score": 6.753571428571429,
       "rank": null,
       "dates": [
         "2026-02-08",
@@ -7482,7 +7508,7 @@
       "cuisines": [
         "American"
       ],
-      "score": 6.74299674267101,
+      "score": 6.742857142857143,
       "rank": null,
       "dates": [
         "2026-04-04"
@@ -7507,7 +7533,7 @@
         "Mexican",
         "Fast Casual"
       ],
-      "score": 6.732247557003257,
+      "score": 6.732142857142858,
       "rank": null,
       "dates": [
         "2026-06-28"
@@ -7531,7 +7557,7 @@
       "cuisines": [
         "Japanese"
       ],
-      "score": 6.721498371335505,
+      "score": 6.7214285714285715,
       "rank": null,
       "dates": [
         "2026-09-19"
@@ -7558,7 +7584,7 @@
         "Mediterranean",
         "Bowls"
       ],
-      "score": 6.710749185667753,
+      "score": 6.710714285714285,
       "rank": null,
       "dates": [
         "2026-11-28"
@@ -17680,6 +17706,20 @@
       "count": 2,
       "restaurants": [
         "the-nitro-bar-9146ac24d1-2"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "count": 1,
+      "restaurants": [
+        "amy-s-place-1d0bcb5cda"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "count": 1,
+      "restaurants": [
+        "ciao-ciao-0b41aab17e"
       ]
     }
   ]
