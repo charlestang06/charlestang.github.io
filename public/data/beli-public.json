@@ -4,7 +4,7 @@
     "handle": "charlestang06",
     "url": "https://beliapp.co/app/charlestang06"
   },
-  "syncedAt": "2026-12-13T05:13:44.318335+00:00",
+  "syncedAt": "2026-12-14T04:24:21.189482+00:00",
   "source": "live",
   "calendarSemantics": "Dining activity recorded on Beli. Retrieved calendar months show the source report through the sync date; gaps mean no recorded activity, not no dining. Other months contain only explicit visit_dates and gaps are unknown. Counts may include repeat records for the same place.",
   "calendarMonths": [
@@ -22,7 +22,7 @@
     "2026-12"
   ],
   "stats": {
-    "rankedPlaces": 628,
+    "rankedPlaces": 629,
     "rankedThisYear": null,
     "weekStreak": null
   },
@@ -11473,7 +11473,8 @@
       "city": "New York, NY",
       "country": "United States",
       "cuisines": [
-        "Coffee Shop"
+        "Bakery",
+        "Coffee"
       ],
       "score": 7.525,
       "rank": null,
@@ -12840,7 +12841,6 @@
       "city": "New York, NY",
       "country": "United States",
       "cuisines": [
-        "Bar Food",
         "Korean"
       ],
       "score": 8.14375,
@@ -14952,7 +14952,7 @@
         "Ice Cream",
         "Asian"
       ],
-      "score": 6.5058823529411764,
+      "score": 6.516666666666667,
       "rank": null,
       "dates": [
         "2025-04-14"
@@ -14978,7 +14978,7 @@
         "Dessert",
         "European"
       ],
-      "score": 6.311764705882354,
+      "score": 6.333333333333334,
       "rank": null,
       "dates": [
         "2024-12-29"
@@ -15003,7 +15003,7 @@
         "A\u00e7a\u00ed Bowls",
         "Crepes"
       ],
-      "score": 6.11764705882353,
+      "score": 6.15,
       "rank": null,
       "dates": [
         "2026-05-12"
@@ -15029,7 +15029,7 @@
         "Ice Cream",
         "Gelato"
       ],
-      "score": 5.923529411764706,
+      "score": 5.966666666666667,
       "rank": null,
       "dates": [
         "2026-04-30"
@@ -15054,7 +15054,7 @@
         "Ice Cream",
         "Fast Food"
       ],
-      "score": 5.729411764705882,
+      "score": 5.783333333333333,
       "rank": null,
       "dates": [
         "2026-10-25"
@@ -15079,7 +15079,7 @@
         "Italian",
         "Pizza"
       ],
-      "score": 5.535294117647059,
+      "score": 5.6000000000000005,
       "rank": null,
       "dates": [
         "2026-09-12"
@@ -15103,7 +15103,7 @@
       "cuisines": [
         "Cookies"
       ],
-      "score": 5.341176470588236,
+      "score": 5.416666666666667,
       "rank": null,
       "dates": [
         "2026-01-09"
@@ -15128,7 +15128,7 @@
         "Italian",
         "Dessert"
       ],
-      "score": 5.147058823529412,
+      "score": 5.233333333333333,
       "rank": null,
       "dates": [
         "2025-06-30"
@@ -15152,7 +15152,7 @@
       "cuisines": [
         "Frozen Yogurt"
       ],
-      "score": 4.952941176470588,
+      "score": 5.050000000000001,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2025-12-24T04:28:38.838132Z"
@@ -15176,7 +15176,7 @@
         "Dessert",
         "Cafe"
       ],
-      "score": 4.758823529411765,
+      "score": 4.866666666666667,
       "rank": null,
       "dates": [],
       "firstRankedAt": "2026-03-18T04:59:09.811540Z"
@@ -15199,12 +15199,37 @@
         "Dessert",
         "Ice Cream"
       ],
-      "score": 4.564705882352941,
+      "score": 4.683333333333334,
       "rank": null,
       "dates": [
         "2026-06-16"
       ],
       "firstRankedAt": "2026-06-16T23:24:21.148332Z"
+    },
+    {
+      "key": "cornell-dairy-bar-40ae2c235e",
+      "categories": [
+        "Dessert"
+      ],
+      "websiteUrl": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses/cornell-dairy-bar",
+      "coordinates": {
+        "lat": 42.4471914,
+        "lng": -76.4712747
+      },
+      "imageUrl": null,
+      "name": "Cornell Dairy Bar",
+      "city": "Ithaca, NY",
+      "country": "United States",
+      "cuisines": [
+        "Ice Cream",
+        "Dessert"
+      ],
+      "score": 4.5,
+      "rank": null,
+      "dates": [
+        "2024-08-13"
+      ],
+      "firstRankedAt": "2026-12-14T02:39:45.026915Z"
     },
     {
       "key": "grace-street-coffee-desserts-59fee49278",
@@ -15224,7 +15249,7 @@
         "Korean",
         "Dessert"
       ],
-      "score": 4.370588235294118,
+      "score": 4.316666666666666,
       "rank": null,
       "dates": [
         "2026-06-22"
@@ -15248,7 +15273,7 @@
       "cuisines": [
         "Ice Cream"
       ],
-      "score": 4.176470588235295,
+      "score": 4.133333333333334,
       "rank": null,
       "dates": [
         "2026-07-09"
@@ -15273,7 +15298,7 @@
         "Gelato",
         "Italian"
       ],
-      "score": 3.982352941176471,
+      "score": 3.95,
       "rank": null,
       "dates": [
         "2026-07-01"
@@ -15298,7 +15323,7 @@
         "Frozen Yogurt",
         "Dessert"
       ],
-      "score": 3.7882352941176474,
+      "score": 3.766666666666667,
       "rank": null,
       "dates": [
         "2026-08-13"
@@ -15322,7 +15347,7 @@
       "cuisines": [
         "Dessert"
       ],
-      "score": 3.594117647058824,
+      "score": 3.583333333333334,
       "rank": null,
       "dates": [
         "2025-08-25"
@@ -15515,6 +15540,13 @@
       "restaurants": [
         "coal-yard-cafe-32812780d0",
         "hot-pot-meets-bbq-194bdbc797"
+      ]
+    },
+    {
+      "date": "2024-08-13",
+      "count": 1,
+      "restaurants": [
+        "cornell-dairy-bar-40ae2c235e"
       ]
     },
     {
