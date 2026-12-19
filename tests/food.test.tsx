@@ -103,12 +103,12 @@ function fixture(data = snapshot) {
   );
 }
 
-test("recent favorites show up to three places above 8.5 by visit date, ignoring reranks", () => {
+test("recent favorites show up to three places above 8.0 by visit date, ignoring reranks", () => {
   const restaurants = [
     ["Oldest", 10, "2026-11-10"],
     ["Second", 8.6, "2026-11-14"],
-    ["Threshold", 8.5, "2026-11-19"],
-    ["Newest", 9, "2026-11-15"],
+    ["Threshold", 8.0, "2026-11-19"],
+    ["Newest", 8.25, "2026-11-15"],
     ["Third", 9.2, "2026-11-13"],
     ["Undated", 10, null],
   ].map(([name, score, date], index) => ({

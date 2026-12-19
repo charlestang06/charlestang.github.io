@@ -24,7 +24,7 @@ export function RecentFoodRatings({
         (latest, date) => (date > latest ? date : latest),
         "",
       );
-      return restaurant.score !== null && restaurant.score > 8.5 && visited
+      return restaurant.score !== null && restaurant.score > 8.0 && visited
         ? [{ ...restaurant, score: restaurant.score, visited }]
         : [];
     })
